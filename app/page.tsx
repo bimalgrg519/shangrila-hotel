@@ -91,9 +91,6 @@ export default function Home() {
             <a className="hover:underline" href="mailto:contact@shangrilahotel.com">
               contact@shangrilahotel.com
             </a>
-            <a className="hover:underline" href="https://www.shangrilahotel.com">
-              www.shangrilahotel.com{" "}
-            </a>
           </div>
           <p>© 2026 Shangrila Hotel</p>
         </footer>
